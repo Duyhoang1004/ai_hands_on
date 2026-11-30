@@ -39,11 +39,6 @@ export const TeamInfoSchema = z.object({
   projectUrl: z.string().url(),
 });
 
-export const TeamDataSchema = z.object({
-  team: TeamInfoSchema,
-  members: z.array(MemberSchema).length(4),
-});
-
 export const MembersResponseSchema = z.object({
   team: TeamInfoSchema,
   members: z.array(MemberSchema),
@@ -53,10 +48,5 @@ export const MemberDetailResponseSchema = z.object({
   member: MemberSchema,
 });
 
-export type FeaturedProject = z.infer<typeof FeaturedProjectSchema>;
-export type ContactLinks = z.infer<typeof ContactLinksSchema>;
 export type Member = z.infer<typeof MemberSchema>;
 export type TeamInfo = z.infer<typeof TeamInfoSchema>;
-export type TeamData = z.infer<typeof TeamDataSchema>;
-export type MembersResponse = z.infer<typeof MembersResponseSchema>;
-export type MemberDetailResponse = z.infer<typeof MemberDetailResponseSchema>;
