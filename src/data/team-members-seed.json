@@ -1,0 +1,123 @@
+{
+  "team": {
+    "name": "AI Thực Chiến Team",
+    "slogan": "Xây dựng sản phẩm số tinh gọn — Chuẩn quy trình từ Requirement đến Production",
+    "description": "Nhóm 4 thành viên phối hợp liên chức năng (PM, BA, FE, BE) áp dụng quy trình SDLC hiện đại, tập trung vào tốc độ giao hàng MVP, trải nghiệm người dùng mượt mà và kiến trúc API bền vững.",
+    "contactEmail": "nguyenduyhoang100406@gmail.com",
+    "projectUrl": "https://github.com/users/Duyhoang1004/projects/2"
+  },
+  "members": [
+    {
+      "id": "pm-01",
+      "name": "Nguyễn Duy Hoàng",
+      "role": "PM",
+      "roleLabel": "Product / Project Manager",
+      "avatarUrl": "https://avatars.githubusercontent.com/Duyhoang1004",
+      "bio": "Điều phối phạm vi MVP, quản trị backlog trên GitHub Project và đảm bảo tiến độ giao hàng giữa BA, FE, BE.",
+      "skills": [
+        "Product Strategy",
+        "MVP Scoping",
+        "Agile / Scrum",
+        "GitHub Projects",
+        "Risk Management"
+      ],
+      "experience": "Điều phối Sprint 1 cho dự án Profile Website giới thiệu Team, chuẩn hóa SRS/PRD theo open-sdlc-skills và tối ưu critical path từ Backend API đến Frontend.",
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team",
+          "role": "Product / Project Manager",
+          "summary": "Chốt phạm vi MVP, chia nhỏ 5 User Stories P0, thiết lập timeline và đồng bộ tiến độ trên GitHub Project #2."
+        }
+      ],
+      "contactLinks": {
+        "email": "nguyenduyhoang100406@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/duyhoang1004",
+        "github": "https://github.com/Duyhoang1004"
+      }
+    },
+    {
+      "id": "ba-01",
+      "name": "Trần Minh Anh",
+      "role": "BA",
+      "roleLabel": "Business Analyst",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=MinhAnhBA",
+      "bio": "Phân tích nghiệp vụ, làm rõ yêu cầu Stakeholder và chuẩn hóa bộ Acceptance Criteria (AC) có thể kiểm thử.",
+      "skills": [
+        "Requirement Analysis",
+        "User Stories & AC",
+        "SRS / PRD",
+        "Wireframing",
+        "Stakeholder Alignment"
+      ],
+      "experience": "Chuyển đổi bài toán giới thiệu năng lực team thành đặc tả SRS/PRD rõ ràng, xác định dữ liệu mẫu và các câu hỏi mở cho MVP.",
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team",
+          "role": "Business Analyst",
+          "summary": "Chuẩn hóa bộ AC1–AC5, định nghĩa cấu trúc hồ sơ thành viên và kịch bản kiểm thử luồng lọc vai trò."
+        }
+      ],
+      "contactLinks": {
+        "email": "nguyenduyhoang100406@gmail.com",
+        "linkedin": "https://www.linkedin.com",
+        "github": "https://github.com/Duyhoang1004"
+      }
+    },
+    {
+      "id": "fe-01",
+      "name": "Lê Quang Huy",
+      "role": "FE",
+      "roleLabel": "Frontend Developer",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=QuangHuyFE",
+      "bio": "Xây dựng giao diện Responsive sạch sẽ, mượt mà trên Desktop/Mobile và xử lý đầy đủ trạng thái Loading/Error.",
+      "skills": [
+        "React / Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Responsive UI",
+        "API Integration"
+      ],
+      "experience": "Phát triển Hero/About section, lưới 4 thẻ thành viên kèm bộ lọc vai trò (All/PM/BA/FE/BE) và trang chi tiết hồ sơ thành viên.",
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team",
+          "role": "Frontend Developer",
+          "summary": "Triển khai giao diện responsive 2/4 cột Desktop và 1 cột Mobile, tích hợp API động cùng skeleton loading và error fallback."
+        }
+      ],
+      "contactLinks": {
+        "email": "nguyenduyhoang100406@gmail.com",
+        "linkedin": "https://www.linkedin.com",
+        "github": "https://github.com/Duyhoang1004"
+      }
+    },
+    {
+      "id": "be-01",
+      "name": "Phạm Đức Thắng",
+      "role": "BE",
+      "roleLabel": "Backend Developer",
+      "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=DucThangBE",
+      "bio": "Thiết kế Data Schema, phát triển RESTful API ổn định và chuẩn hóa seed data cho hệ thống.",
+      "skills": [
+        "Node.js / Express",
+        "RESTful API",
+        "Schema Design",
+        "Contract Testing",
+        "Seed Data"
+      ],
+      "experience": "Thiết kế mô hình dữ liệu thành viên và cung cấp các endpoint GET /api/members, GET /api/members/:id kèm kiểm thử schema.",
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team",
+          "role": "Backend Developer",
+          "summary": "Xây dựng API danh sách và chi tiết 4 thành viên, xử lý mã lỗi 404 và cung cấp bộ seed data chuẩn hóa."
+        }
+      ],
+      "contactLinks": {
+        "email": "nguyenduyhoang100406@gmail.com",
+        "linkedin": "https://www.linkedin.com",
+        "github": "https://github.com/Duyhoang1004"
+      }
+    }
+  ]
+}
